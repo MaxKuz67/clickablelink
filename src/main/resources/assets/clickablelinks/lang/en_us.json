@@ -1,0 +1,6 @@
+{
+  "screen.clickablelinks.confirm.title": "Open link",
+  "screen.clickablelinks.confirm.warning": "Are you sure you want to open this link? It may be unsafe.",
+  "screen.clickablelinks.confirm.open": "Open",
+  "screen.clickablelinks.confirm.cancel": "Cancel"
+}
